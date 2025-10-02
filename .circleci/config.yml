@@ -233,7 +233,7 @@ jobs:
 
 workflows:
   version: 2
-  core_tests:
+  build:
     unless: << pipeline.parameters.plugin_test >>
     jobs:
       - trigger_plugin_piplines

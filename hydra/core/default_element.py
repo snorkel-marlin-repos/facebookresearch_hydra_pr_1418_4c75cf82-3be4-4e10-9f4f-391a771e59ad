@@ -170,7 +170,7 @@ class InputDefault:
             # name computation should be deferred to after the final config group choice is done
 
             if "_name_" in package:
-                # DEPRECATED: remove in 1.2 (Warning in config_repository.py)
+                # DEPRECATED: remove in 1.2 (Warning in TODO)
                 package = package.replace("_name_", name)
 
         if parent_package == "":
